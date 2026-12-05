@@ -1,6 +1,6 @@
 cask "stillswitch" do
-  version "1.0.16,98"
-  sha256 "7b040b1bb58c8312c3e8fe7d6e0a5bf1ec4281bafaf6ad1fd89cf5d4374a2e23"
+  version "1.0.17,99"
+  sha256 "27c2ad6e7a985b20cfe0a928b58c2fe275e5a5dc78d95618d7048500fd2790d5"
 
   url "https://stillswitch.app/downloads/v1/StillSwitch-#{version.csv.first}-#{version.csv.second}-arm64.zip?source=homebrew"
   name "StillSwitch"
